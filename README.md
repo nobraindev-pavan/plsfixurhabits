@@ -1,5 +1,8 @@
 
-Website Link   https://nobraindev-pavan.github.io/plsfixurhabits/
+Website Link-plsfixurhabits.vercel.app
+
+
+https://nobraindev-pavan.github.io/plsfixurhabits/
 
 Habit Garden 🌱
 Habit Garden is a beautiful, cottagecore-inspired habit tracker that transforms your daily routines into a flourishing digital garden. Instead of just checking boxes, you water your plants to help them grow from tiny seeds into blooming flowers.

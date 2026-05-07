@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Habit Garden 🌱</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Decorative background blobs -->
+  <div class="bg-blob blob1"></div>
+  <div class="bg-blob blob2"></div>
+  <div class="bg-blob blob3"></div>
+
+  <main class="container">
+
+    <!-- Header -->
+    <header class="header">
+      <div class="header-icon">🌿</div>
+      <h1>Habit Garden</h1>
+      <p class="tagline">Nurture your habits, watch them bloom</p>
+    </header>
+
+    <!-- Add Habit -->
+    <section class="add-section">
+      <input
+        type="text"
+        id="habit-input"
+        class="habit-input"
+        placeholder="Name a new habit to grow..."
+        maxlength="40"
+      />
+      <button id="add-btn" class="add-btn" onclick="addHabit()">+ Plant</button>
+    </section>
+
+    <!-- Stats Bar (shown when habits exist) -->
+    <section class="stats-bar" id="stats-bar"></section>
+
+    <!-- Habit Cards Grid -->
+    <section class="habits-grid" id="habits-grid"></section>
+
+    <!-- Empty State -->
+    <div class="empty-state" id="empty-state">
+      <div class="empty-icon">🌾</div>
+      <h2>Your garden is empty</h2>
+      <p>Add a habit above to plant your first seed!</p>
+    </div>
+
+  </main>
+
+  <!-- Celebration particles container -->
+  <div class="celebration" id="celebration"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
